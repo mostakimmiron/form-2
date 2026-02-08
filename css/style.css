@@ -1,0 +1,11 @@
+.container{
+  max-width: 420px; 
+}
+.form-control:focus{
+  box-shadow: none;
+  border-color: purple;
+}
+.btn{
+  padding: 10px;
+  font-size: 16px;
+}

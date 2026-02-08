@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>hello</title>
+	<!-- css links-->
+	 <link rel="stylesheet" href="css/bootstrap.css">
+	 <!--<link rel="stylesheet" href="css/bootstrap.min.css">-->
+	<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ <div class="container mt-5">
+  <form class="needs-validation" novalidate>
+
+    <!-- Name -->
+    <div class="mb-3">
+      <label for="name" class="form-label">Enter number or email</label>
+      <input
+        type="text"
+        class="form-control"
+        id="name"
+        required
+      >
+
+      <div class="valid-feedback">
+        Looks good!
+      </div>
+
+      <div class="invalid-feedback">
+        Please enter your number or email.
+      </div>
+    </div>
+
+    <!-- Email -->
+    <div class="mb-3">
+      <label for="email" class="form-label">Enter your password</label>
+      <input
+        type="email"
+        class="form-control"
+        id="email"
+        required
+      >
+
+      <div class="valid-feedback">
+        Looks good!
+      </div>
+
+      <div class="invalid-feedback">
+        Please enter password.
+      </div>
+    </div>
+
+    <!-- Button -->
+    <div class="mb-3">
+      <button type="submit" class="btn btn-dark w-100">
+        Submit
+      </button>
+    </div>
+
+  </form>
+</div>
+<script src="icone/0-square-fill.svg"></script>
+ 	<!-- js links-->
+ 	<script src="js/script.js"></script>
+ 	<script src="js/bootstrap.bundle.min.js"></script>
+ 	<script>
+  (() => {
+    'use strict';
+
+    const forms = document.querySelectorAll('.needs-validation');
+
+    Array.from(forms).forEach(form => {
+      form.addEventListener('submit', event => {
+        if (!form.checkValidity()) {
+          event.preventDefault();    
+          event.stopPropagation();
+        }
+        form.classList.add('was-validated') 
+      }, false);
+    });
+  })();
+</script>
+
+</body>
+</html>
